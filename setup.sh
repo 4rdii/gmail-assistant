@@ -49,9 +49,8 @@ echo "  1. Go to Google Cloud Console -> APIs & Services -> Credentials"
 echo "     https://console.cloud.google.com/apis/credentials"
 echo
 echo "  2. Create an OAuth 2.0 Client ID:"
-echo "     - Application type: Web application"
+echo "     - Application type: Desktop app"
 echo "     - Name: Gmail Calendar Assistant (or anything)"
-echo "     - Authorized redirect URIs: http://<your-vps>:8765/callback"
 echo
 echo "  3. Copy the Client ID and Client Secret into .env"
 echo
